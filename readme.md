@@ -218,9 +218,9 @@ Setelah mencoba untuk membuat endpoint-enpoint diatas yang bisa digunakan untuk 
 
 ## 5. Hasil dan Pembahasan
 
-Pada tahap implementasi pada subbab 4, bisa dilihat bahwa kode program berhasil dimodifikasi sesuai instruksi yang diberikan. Database directors juga dapat dibuat dan bisa menyimpan tabel directors dan data data didalamnya, serta endpoint /directors juga telah berhasil menggunakan query SQL untuk mengakses, menyimpan serta mengelola data.\
+Pada tahap implementasi pada subbab 4, bisa dilihat bahwa kode program berhasil dimodifikasi sesuai instruksi yang diberikan. Database directors juga dapat dibuat dan bisa menyimpan tabel directors dan data data didalamnya, serta endpoint /directors juga telah berhasil menggunakan query SQL untuk mengakses, menyimpan serta mengelola data.
 
-Pengujian menggunakan Postman menunjukkan bahwa data sutradara dapat ditambahkan, diperbarui, dihapus, dan ditampilkan secara persisten. Hal ini membuktikan bahwa integrasi antara Express dan SQLite ini telah berjalan sesuai harapan.\
+Pengujian menggunakan Postman menunjukkan bahwa data sutradara dapat ditambahkan, diperbarui, dihapus, dan ditampilkan secara persisten. Hal ini membuktikan bahwa integrasi antara Express dan SQLite ini telah berjalan sesuai harapan.
 
 Tantangan yang saya hadapi antara lain adalah memastikan struktur query SQL benar, serta menangani error handling ketika data yang diminta tidak tersedia atau format input tidak sesuai. Melalui proses ini, saya berharap pemahaman saya tentang penggunaan callback dalam logika asinkron ini akan semakin meningkat.
 
